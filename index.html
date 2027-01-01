@@ -1,17 +1,17 @@
 <!doctype html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="logo.png">
 <title>Dhaka Hanger Mart — Display Better, Sell Better</title>
-<meta name="description" content="Dhaka Hanger Mart, Mirpur 10 — Hanger, Mannequin, Display Rack, Wall Fitting, Shop Lighting, Signage ও Shop Interior Solution. Experience Centre: Metro Rail Pillar 231, Mirpur 10, Dhaka.">
+<meta name="description" content="Dhaka Hanger Mart — Hanger, Mannequin, Display Rack, Wall Fitting, Shop Lighting, Signage and Shop Interior Solutions. Experience Centre: House 5, Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Store","name":"Dhaka Hanger Mart","slogan":"Display Better, Sell Better","telephone":"+8801842133910","sameAs":["https://www.facebook.com/dhakahangermart"],"address":{"@type":"PostalAddress","streetAddress":"Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7","addressLocality":"Dhaka","addressCountry":"BD"},"openingHours":"Mo-Su 10:00-22:00"}
+{"@context":"https://schema.org","@type":"Store","name":"Dhaka Hanger Mart","slogan":"Display Better, Sell Better","telephone":"+8801842133910","sameAs":["https://www.facebook.com/dhakahangermart"],"address":{"@type":"PostalAddress","streetAddress":"House 5, Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7","addressLocality":"Dhaka","addressCountry":"BD"},"openingHours":"Mo-Su 10:00-22:00"}
 </script>
 <style>
 :root{
@@ -36,7 +36,7 @@ a{color:inherit}
 
 /* ---------- Top navigation ---------- */
 .topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.topbar-in{max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.topbar-in{max-width:1280px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
 .brand img{height:44px;width:auto;display:block}
 .brand b{font-size:18px;line-height:1.15;display:block}
@@ -47,11 +47,21 @@ nav.main::-webkit-scrollbar{display:none}
 nav.main a{text-decoration:none;font-weight:600;font-size:15.5px;padding:9px 15px;border-radius:99px;white-space:nowrap;color:var(--muted);transition:color .25s,background .25s}
 nav.main a:hover{color:var(--orange)}
 nav.main a.active{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(242,98,15,.35)}
+/* Language switch EN | BN */
+.lang-switch{display:flex;align-items:center;background:var(--soft);border:1.5px solid var(--line);border-radius:99px;padding:3px;flex:none}
+.lang-switch button{border:0;background:transparent;font:inherit;font-weight:700;font-size:14.5px;line-height:1;padding:9px 16px;border-radius:99px;cursor:pointer;color:var(--muted);min-height:38px;min-width:52px;transition:color .2s,background .2s}
+.lang-switch button:hover{color:var(--orange)}
+.lang-switch button.active{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(242,98,15,.35)}
 .nav-call{display:none;align-items:center;gap:8px;background:var(--grad);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:99px;font-size:15px;flex:none}
 .nav-call svg{width:17px;height:17px}
-@media(min-width:900px){.nav-call{display:inline-flex}}
+@media(min-width:1240px){.nav-call{display:inline-flex}}
 @media(max-width:899px){
-  .topbar-in{gap:8px;padding-bottom:8px}
+  .topbar-in{gap:8px;padding:10px 14px 8px}
+  .brand img{height:38px}
+  .brand b{font-size:16px}
+  .brand small{font-size:11px}
+  .lang-switch{order:2;margin-left:auto}
+  .lang-switch button{padding:8px 13px;min-width:48px}
   nav.main{order:3;width:100%;margin-left:0;padding-bottom:2px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;overflow:visible}
   nav.main a{padding:8px 4px;font-size:14.5px;background:var(--soft);text-align:center}
   nav.main a.active{background:var(--grad)}
@@ -101,14 +111,13 @@ h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 .chips a{font-size:13.5px;font-weight:600;text-decoration:none;background:var(--soft);border:1px solid var(--line);padding:6px 13px;border-radius:99px;transition:border-color .2s,color .2s}
 .chips a:hover{border-color:var(--orange);color:var(--orange)}
 
-/* ---------- Facebook + locations (top) ---------- */
+/* ---------- Facebook + location (top) ---------- */
 .top-block{max-width:1120px;margin:26px auto 0;padding:0 18px}
 .fb-btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;border-radius:17px;background:var(--fb);color:#fff;font-size:17.5px;font-weight:700;text-decoration:none;padding:13px 18px;box-shadow:0 12px 26px rgba(24,119,242,.3);text-align:left}
 .fb-btn svg{width:27px;height:27px;flex:none}
 .fb-btn small{display:block;font-size:13.5px;font-weight:500;opacity:.92;line-height:1.35}
 .fb-btn:active{transform:scale(.99)}
-.locations{display:grid;gap:14px;margin-top:14px}
-@media(min-width:760px){.locations{grid-template-columns:1fr 1fr}}
+.locations{display:grid;gap:14px;margin-top:14px;grid-template-columns:1fr}
 .loc{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:19px 20px;text-decoration:none;transition:border-color .25s,transform .25s}
 .loc:hover{border-color:var(--orange);transform:translateY(-2px)}
 .loc .pin{flex:none;width:44px;height:44px;border-radius:14px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center}
@@ -127,12 +136,9 @@ h2{font-size:clamp(24px,4.6vw,34px);font-weight:700;line-height:1.3;margin-top:5
 .grid{display:grid;gap:16px;margin-top:24px}
 .g-cat{grid-template-columns:1fr}
 @media(min-width:600px){.g-cat{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:960px){.g-cat{grid-template-columns:repeat(3,1fr)}.g-cat .card:last-child{grid-column:span 1}}
+@media(min-width:960px){.g-cat{grid-template-columns:repeat(3,1fr)}}
 .g-2{grid-template-columns:1fr}
 @media(min-width:760px){.g-2{grid-template-columns:1fr 1fr}}
-.g-4{grid-template-columns:1fr}
-@media(min-width:600px){.g-4{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:960px){.g-4{grid-template-columns:repeat(4,1fr)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 22px;display:flex;flex-direction:column;transition:border-color .25s,transform .25s}
 .card:hover{border-color:var(--orange);transform:translateY(-3px)}
 .icon{width:54px;height:54px;border-radius:16px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 20px rgba(242,98,15,.3)}
@@ -241,13 +247,17 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
       <span><b>Dhaka <span>Hanger Mart</span></b><small>Display Better, Sell Better</small></span>
     </a>
     <nav class="main" aria-label="Main navigation">
-      <a href="#home" data-nav="home">Home</a>
-      <a href="#products" data-nav="products">Products</a>
-      <a href="#services" data-nav="services">Services</a>
-      <a href="#projects" data-nav="projects">Projects</a>
-      <a href="#about" data-nav="about">About</a>
-      <a href="#contact" data-nav="contact">Contact</a>
+      <a href="#home" data-nav="home" data-bn="হোম">Home</a>
+      <a href="#products" data-nav="products" data-bn="প্রোডাক্ট">Products</a>
+      <a href="#services" data-nav="services" data-bn="সার্ভিস">Services</a>
+      <a href="#projects" data-nav="projects" data-bn="প্রজেক্ট">Projects</a>
+      <a href="#about" data-nav="about" data-bn="আমাদের সম্পর্কে">About</a>
+      <a href="#contact" data-nav="contact" data-bn="যোগাযোগ">Contact</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Language / ভাষা">
+      <button type="button" id="langEn" class="active" aria-pressed="true">EN</button>
+      <button type="button" id="langBn" aria-pressed="false">BN</button>
+    </div>
     <a class="nav-call" href="tel:+8801842133910">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>
       01842-133910
@@ -262,30 +272,30 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
   <div class="hero">
     <div class="hero-in">
       <div>
-        <span class="eyebrow"><span class="dot" id="heroDot"></span><span id="heroOpen">প্রতিদিন সকাল ১০টা – রাত ১০টা</span></span>
-        <h1>দোকানের ডিসপ্লে সুন্দর হলে, <span class="grad">বিক্রিও বাড়ে</span></h1>
-        <p class="lead">Hanger, Mannequin, Display Rack, Wall Fitting, Shop Lighting, Signage থেকে পুরো Shop Interior — আপনার দোকানের ডিসপ্লের সব সমাধান এক জায়গায়, Mirpur 10 Experience Centre-এ।</p>
+        <span class="eyebrow"><span class="dot" id="heroDot"></span><span id="heroOpen">Open daily 10 AM – 10 PM</span></span>
+        <h1 data-bn="দোকানের ডিসপ্লে সুন্দর হলে, <span class='grad'>বিক্রিও বাড়ে</span>">A beautiful shop display means <span class="grad">more sales</span></h1>
+        <p class="lead" data-bn="Hanger, Mannequin, Display Rack, Wall Fitting, Shop Lighting, Signage থেকে পুরো Shop Interior — আপনার দোকানের ডিসপ্লের সব সমাধান এক জায়গায়, Mirpur 10 Experience Centre-এ।">Hanger, Mannequin, Display Rack, Wall Fitting, Shop Lighting, Signage and complete Shop Interior — every display solution for your shop in one place, at our Mirpur 10 Experience Centre.</p>
         <div class="hero-cta">
           <a class="btn btn-call" href="tel:+8801323579979">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>
-            কল করুন
+            <span data-bn="কল করুন">Call Now</span>
           </a>
-          <a class="btn btn-wa" href="https://wa.me/8801323579979?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20Dhaka%20Hanger%20Mart%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">
+          <a class="btn btn-wa js-wa-general" href="https://wa.me/8801323579979" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.25 8.24Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.45 1.03 2.62.12.16 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>
             WhatsApp
           </a>
-          <a class="btn btn-ghost" href="#products">Products দেখুন</a>
+          <a class="btn btn-ghost" href="#products" data-bn="Products দেখুন">View Products</a>
         </div>
         <div class="hero-points">
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Experience Centre-এ দেখে বেছে নিন</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Salesman-এর সরাসরি পরামর্শ</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Quotation-ভিত্তিক পরিষ্কার হিসাব</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-bn="Experience Centre-এ দেখে বেছে নিন">See and choose at the Experience Centre</span></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-bn="Salesman-এর সরাসরি পরামর্শ">Direct advice from our sales team</span></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-bn="Quotation-ভিত্তিক পরিষ্কার হিসাব">Clear, quotation-based pricing</span></span>
         </div>
       </div>
       <div class="hero-card">
         <img src="logo.png" alt="Dhaka Hanger Mart (DHM) logo">
         <p class="tag">Display Better, Sell Better</p>
-        <p class="hours">খোলা প্রতিদিন: <strong>সকাল ১০টা – রাত ১০টা</strong></p>
+        <p class="hours" data-bn="খোলা প্রতিদিন: <strong>সকাল ১০টা – রাত ১০টা</strong>">Open daily: <strong>10 AM – 10 PM</strong></p>
         <div class="chips" id="heroChips"></div>
       </div>
     </div>
@@ -294,43 +304,43 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
   <div class="top-block">
     <a class="fb-btn" href="https://www.facebook.com/dhakahangermart" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.45 2.89h-2.33v6.99A10 10 0 0 0 22 12Z"/></svg>
-      <span>আমাদের Facebook Page<small>facebook.com/dhakahangermart — নতুন product ও আপডেট পেতে ফলো করে রাখুন</small></span>
+      <span data-bn="আমাদের Facebook Page<small>facebook.com/dhakahangermart — নতুন product ও আপডেট পেতে ফলো করে রাখুন</small>">Our Facebook Page<small>facebook.com/dhakahangermart — follow us for new products and updates</small></span>
     </a>
-    <div class="locations js-locations" aria-label="আমাদের ঠিকানা"></div>
+    <div class="locations js-locations" aria-label="Our address"></div>
   </div>
 
   <div class="wrap">
     <section class="block">
       <div class="sec-head reveal">
         <p class="kicker">Products</p>
-        <h2>আমাদের Product Category</h2>
-        <p>দোকান সাজানোর প্রতিটি জিনিস — পছন্দের category-তে WhatsApp-এ সরাসরি জিজ্ঞেস করুন, salesman দাম ও বিস্তারিত জানিয়ে দেবেন।</p>
+        <h2 data-bn="আমাদের Product Category">Our Product Categories</h2>
+        <p data-bn="দোকান সাজানোর প্রতিটি জিনিস — পছন্দের category-তে WhatsApp-এ সরাসরি জিজ্ঞেস করুন, salesman দাম ও বিস্তারিত জানিয়ে দেবেন।">Everything you need to set up your shop — ask about any category directly on WhatsApp and our sales team will share prices and details.</p>
       </div>
       <div class="grid g-cat js-categories"></div>
     </section>
 
     <section class="block">
       <div class="sec-head reveal">
-        <p class="kicker">Why Dhaka Hanger Mart</p>
-        <h2>কেন আমাদের কাছ থেকে নেবেন?</h2>
+        <p class="kicker" data-bn="কেন Dhaka Hanger Mart">Why Dhaka Hanger Mart</p>
+        <h2 data-bn="কেন আমাদের কাছ থেকে নেবেন?">Why buy from us?</h2>
       </div>
       <div class="why js-why"></div>
     </section>
 
     <section class="block">
       <div class="sec-head reveal">
-        <p class="kicker">How to Order</p>
-        <h2>অর্ডার করা খুব সহজ</h2>
-        <p>কল বা WhatsApp-এ শুরু করুন — বাকিটা salesman-ই গাইড করবেন।</p>
+        <p class="kicker" data-bn="অর্ডার করার নিয়ম">How to Order</p>
+        <h2 data-bn="অর্ডার করা খুব সহজ">Ordering is easy</h2>
+        <p data-bn="কল বা WhatsApp-এ শুরু করুন — বাকিটা salesman-ই গাইড করবেন।">Start with a call or WhatsApp message — our sales team will guide you through the rest.</p>
       </div>
       <div class="steps js-steps"></div>
     </section>
 
     <section class="block">
       <div class="sec-head reveal">
-        <p class="kicker">Sales Team</p>
-        <h2>আমাদের সেলস টিম</h2>
-        <p>সরাসরি কথা বলুন — কোনটা আপনার দোকানের জন্য ঠিক হবে, পরামর্শসহ জানতে পারবেন।</p>
+        <p class="kicker" data-bn="সেলস টিম">Sales Team</p>
+        <h2 data-bn="আমাদের সেলস টিম">Meet our sales team</h2>
+        <p data-bn="সরাসরি কথা বলুন — কোনটা আপনার দোকানের জন্য ঠিক হবে, পরামর্শসহ জানতে পারবেন।">Talk to us directly — get advice on what will work best for your shop.</p>
       </div>
       <div class="team js-team"></div>
     </section>
@@ -338,17 +348,17 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
     <section class="block">
       <div class="sec-head reveal">
         <p class="kicker">FAQ</p>
-        <h2>সাধারণ জিজ্ঞাসা</h2>
+        <h2 data-bn="সাধারণ জিজ্ঞাসা">Frequently asked questions</h2>
       </div>
       <div class="faq js-faq"></div>
     </section>
 
     <div class="cta-band reveal">
-      <h2>আপনার দোকানটা নতুন করে সাজাতে চান?</h2>
-      <p>আজই কল বা WhatsApp করুন — অথবা Mirpur 10 Experience Centre-এ এসে নিজে দেখে যান।</p>
+      <h2 data-bn="আপনার দোকানটা নতুন করে সাজাতে চান?">Want to give your shop a fresh new look?</h2>
+      <p data-bn="আজই কল বা WhatsApp করুন — অথবা Mirpur 10 Experience Centre-এ এসে নিজে দেখে যান।">Call or WhatsApp us today — or visit our Mirpur 10 Experience Centre and see it for yourself.</p>
       <div class="hero-cta">
-        <a class="btn btn-call" href="tel:+8801842133910">হটলাইন: 01842-133910</a>
-        <a class="btn btn-wa" href="https://wa.me/8801323579979" target="_blank" rel="noopener">WhatsApp করুন</a>
+        <a class="btn btn-call" href="tel:+8801842133910" data-bn="হটলাইন: 01842-133910">Hotline: 01842-133910</a>
+        <a class="btn btn-wa" href="https://wa.me/8801323579979" target="_blank" rel="noopener" data-bn="WhatsApp করুন">Chat on WhatsApp</a>
       </div>
     </div>
   </div>
@@ -360,17 +370,17 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
     <section class="block">
       <div class="sec-head reveal">
         <p class="kicker">Products</p>
-        <h2>Product Category</h2>
-        <p>প্রতিটি category-র বিস্তারিত ও দাম জানতে WhatsApp বাটনে চাপ দিন — সরাসরি salesman-এর সঙ্গে কথা হবে। Experience Centre-এ এসে দেখেও বেছে নিতে পারবেন।</p>
+        <h2 data-bn="Product Category">Product Categories</h2>
+        <p data-bn="প্রতিটি category-র বিস্তারিত ও দাম জানতে WhatsApp বাটনে চাপ দিন — সরাসরি salesman-এর সঙ্গে কথা হবে। Experience Centre-এ এসে দেখেও বেছে নিতে পারবেন।">Tap the WhatsApp button on any category for details and prices — you will talk directly with our sales team. You can also visit the Experience Centre and choose in person.</p>
       </div>
       <div class="grid g-cat js-categories"></div>
     </section>
     <div class="cta-band reveal">
-      <h2>কোনটা আপনার দোকানের জন্য ঠিক হবে বুঝতে পারছেন না?</h2>
-      <p>দোকানের ধরন আর জায়গার মাপ জানালে salesman সঠিক পরামর্শ দেবেন।</p>
+      <h2 data-bn="কোনটা আপনার দোকানের জন্য ঠিক হবে বুঝতে পারছেন না?">Not sure what will suit your shop?</h2>
+      <p data-bn="দোকানের ধরন আর জায়গার মাপ জানালে salesman সঠিক পরামর্শ দেবেন।">Tell us your shop type and space size, and our sales team will give you the right advice.</p>
       <div class="hero-cta">
-        <a class="btn btn-call" href="tel:+8801323579979">কল করুন: 01323-579979</a>
-        <a class="btn btn-wa" href="https://wa.me/8801323579979" target="_blank" rel="noopener">WhatsApp করুন</a>
+        <a class="btn btn-call" href="tel:+8801323579979" data-bn="কল করুন: 01323-579979">Call: 01323-579979</a>
+        <a class="btn btn-wa" href="https://wa.me/8801323579979" target="_blank" rel="noopener" data-bn="WhatsApp করুন">Chat on WhatsApp</a>
       </div>
     </div>
   </div>
@@ -382,24 +392,24 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
     <section class="block">
       <div class="sec-head reveal">
         <p class="kicker">Services</p>
-        <h2>আমাদের Service</h2>
-        <p>শুধু product নয় — দোকান সাজানোর পুরো সমাধান। ছোট আপডেট থেকে সম্পূর্ণ নতুন interior পর্যন্ত।</p>
+        <h2 data-bn="আমাদের Service">Our Services</h2>
+        <p data-bn="শুধু product নয় — দোকান সাজানোর পুরো সমাধান। ছোট আপডেট থেকে সম্পূর্ণ নতুন interior পর্যন্ত।">Not just products — a complete solution for setting up your shop, from a small update to a brand-new interior.</p>
       </div>
       <div class="grid g-2 js-services"></div>
     </section>
     <section class="block">
       <div class="sec-head reveal">
-        <p class="kicker">How to Order</p>
-        <h2>কীভাবে শুরু করবেন?</h2>
+        <p class="kicker" data-bn="অর্ডার করার নিয়ম">How to Order</p>
+        <h2 data-bn="কীভাবে শুরু করবেন?">How do you get started?</h2>
       </div>
       <div class="steps js-steps"></div>
     </section>
     <div class="cta-band reveal">
-      <h2>Service নিয়ে কথা বলতে চান?</h2>
-      <p>কল বা WhatsApp-এ আপনার দোকানের কথা জানান, quotationসহ বিস্তারিত পেয়ে যাবেন।</p>
+      <h2 data-bn="Service নিয়ে কথা বলতে চান?">Want to talk about a service?</h2>
+      <p data-bn="কল বা WhatsApp-এ আপনার দোকানের কথা জানান, quotationসহ বিস্তারিত পেয়ে যাবেন।">Tell us about your shop by call or WhatsApp and get full details with a quotation.</p>
       <div class="hero-cta">
-        <a class="btn btn-call" href="tel:+8801842133910">হটলাইন: 01842-133910</a>
-        <a class="btn btn-wa" href="https://wa.me/8801323579979" target="_blank" rel="noopener">WhatsApp করুন</a>
+        <a class="btn btn-call" href="tel:+8801842133910" data-bn="হটলাইন: 01842-133910">Hotline: 01842-133910</a>
+        <a class="btn btn-wa" href="https://wa.me/8801323579979" target="_blank" rel="noopener" data-bn="WhatsApp করুন">Chat on WhatsApp</a>
       </div>
     </div>
   </div>
@@ -411,24 +421,24 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
     <section class="block">
       <div class="sec-head reveal">
         <p class="kicker">Projects</p>
-        <h2>Interior Project Solution</h2>
-        <p>নতুন দোকান হোক বা পুরনো দোকানের নতুন সাজ — আপনার জায়গা ও বাজেট অনুযায়ী পুরো display setup-এর পরিকল্পনা করে দিই।</p>
+        <h2 data-bn="Interior Project Solution">Interior Project Solutions</h2>
+        <p data-bn="নতুন দোকান হোক বা পুরনো দোকানের নতুন সাজ — আপনার জায়গা ও বাজেট অনুযায়ী পুরো display setup-এর পরিকল্পনা করে দিই।">Whether it is a new shop or a fresh look for an old one — we plan your complete display setup around your space and budget.</p>
       </div>
       <div class="grid g-2 js-projects"></div>
     </section>
     <section class="block">
       <div class="sec-head reveal">
-        <p class="kicker">Process</p>
-        <h2>Project যেভাবে এগোয়</h2>
+        <p class="kicker" data-bn="প্রক্রিয়া">Process</p>
+        <h2 data-bn="Project যেভাবে এগোয়">How a project moves forward</h2>
       </div>
       <div class="steps js-steps"></div>
     </section>
     <div class="cta-band reveal">
-      <h2>আপনার দোকানের project নিয়ে আলোচনা করুন</h2>
-      <p>জায়গার মাপ আর দোকানের ধরন জানালে quotation তৈরি করে দেব।</p>
+      <h2 data-bn="আপনার দোকানের project নিয়ে আলোচনা করুন">Discuss your shop project with us</h2>
+      <p data-bn="জায়গার মাপ আর দোকানের ধরন জানালে quotation তৈরি করে দেব।">Share your space size and shop type and we will prepare a quotation.</p>
       <div class="hero-cta">
-        <a class="btn btn-call" href="tel:+8801323579979">কল করুন: 01323-579979</a>
-        <a class="btn btn-wa" href="https://wa.me/8801323579979?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0%20%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%20interior%20project%20%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87%20%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ আলোচনা করুন</a>
+        <a class="btn btn-call" href="tel:+8801323579979" data-bn="কল করুন: 01323-579979">Call: 01323-579979</a>
+        <a class="btn btn-wa js-wa-project" href="https://wa.me/8801323579979" target="_blank" rel="noopener" data-bn="WhatsApp-এ আলোচনা করুন">Discuss on WhatsApp</a>
       </div>
     </div>
   </div>
@@ -439,9 +449,9 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
   <div class="wrap">
     <section class="block">
       <div class="sec-head reveal">
-        <p class="kicker">About Us</p>
+        <p class="kicker" data-bn="আমাদের সম্পর্কে">About Us</p>
         <h2>Dhaka Hanger Mart</h2>
-        <p>Display Better, Sell Better — এই বিশ্বাস থেকেই আমাদের কাজ। দোকানের পণ্য যত সুন্দরভাবে সাজানো থাকবে, ক্রেতার চোখে তত বেশি পড়বে, বিক্রিও তত বাড়বে।</p>
+        <p data-bn="Display Better, Sell Better — এই বিশ্বাস থেকেই আমাদের কাজ। দোকানের পণ্য যত সুন্দরভাবে সাজানো থাকবে, ক্রেতার চোখে তত বেশি পড়বে, বিক্রিও তত বাড়বে।">Display Better, Sell Better — that belief drives our work. The more beautifully your products are displayed, the more they catch your customers' eyes, and the more you sell.</p>
       </div>
       <div class="grid g-2">
         <div class="panel reveal">
@@ -449,34 +459,35 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
             Experience Centre
           </h3>
-          <p><strong>Mirpur 10, Metro Rail Pillar No. 231</strong><br>Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka</p>
-          <p style="margin-top:10px">এখানে এসে display setup নিজে দেখে, salesman-এর সঙ্গে কথা বলে সিদ্ধান্ত নিতে পারবেন।</p>
+          <p><strong>House 5, Mirpur 10, Metro Rail Pillar No. 231</strong><br>Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka</p>
+          <p style="margin-top:10px" data-bn="এখানে এসে display setup নিজে দেখে, salesman-এর সঙ্গে কথা বলে সিদ্ধান্ত নিতে পারবেন।">Visit us to see the display setups in person and talk with our sales team before you decide.</p>
           <p class="open-now"><span class="dot js-open-dot"></span><span class="js-open-text"></span></p>
         </div>
         <div class="panel reveal">
           <h3>
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
-            Office / Showroom
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span data-bn="খোলার সময় ও যোগাযোগ">Opening Hours &amp; Contact</span>
           </h3>
-          <p><strong>Mirpur-10, Benaroshi Palli, Block-A, House 38/8, Line-21</strong><br>In front of Aslam Hotel</p>
-          <p style="margin-top:10px">খোলা প্রতিদিন: <strong>সকাল ১০টা – রাত ১০টা</strong></p>
-          <p class="open-now"><span class="dot js-open-dot"></span><span class="js-open-text"></span></p>
+          <p data-bn="খোলা প্রতিদিন: <strong>সকাল ১০টা – রাত ১০টা</strong>">Open daily: <strong>10 AM – 10 PM</strong></p>
+          <p style="margin-top:10px" data-bn="হটলাইন: <strong>01842-133910</strong> · <strong>01972-730720</strong>">Hotline: <strong>01842-133910</strong> · <strong>01972-730720</strong></p>
+          <p style="margin-top:10px" data-bn="কল বা WhatsApp-এ সরাসরি salesman-এর সঙ্গে কথা বলুন, অথবা Experience Centre-এ এসে দেখে যান।">Call or WhatsApp to talk directly with our sales team, or come and see the Experience Centre for yourself.</p>
+          <a class="btn btn-call" style="margin-top:18px;width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=Dhaka+Hanger+Mart+House+5+Mirpur+10+Dhaka" target="_blank" rel="noopener" data-bn="Google Maps-এ দেখুন">View on Google Maps</a>
         </div>
       </div>
     </section>
     <section class="block">
       <div class="sec-head reveal">
-        <p class="kicker">Why Us</p>
-        <h2>আমাদের বিশেষত্ব</h2>
+        <p class="kicker" data-bn="কেন আমরা">Why Us</p>
+        <h2 data-bn="আমাদের বিশেষত্ব">What makes us different</h2>
       </div>
       <div class="why js-why"></div>
     </section>
     <div class="cta-band reveal">
-      <h2>একবার Experience Centre ঘুরে যান</h2>
-      <p>Mirpur 10, Metro Rail Pillar 231 — প্রতিদিন সকাল ১০টা থেকে রাত ১০টা।</p>
+      <h2 data-bn="একবার Experience Centre ঘুরে যান">Come and visit the Experience Centre</h2>
+      <p data-bn="House 5, Mirpur 10, Metro Rail Pillar No. 231 — প্রতিদিন সকাল ১০টা থেকে রাত ১০টা।">House 5, Mirpur 10, Metro Rail Pillar No. 231 — open daily from 10 AM to 10 PM.</p>
       <div class="hero-cta">
-        <a class="btn btn-call" href="https://www.google.com/maps/search/?api=1&amp;query=Dhaka+Hanger+Mart+Mirpur+10+Dhaka" target="_blank" rel="noopener">Google Maps-এ দেখুন</a>
-        <a class="btn btn-wa" href="https://wa.me/8801323579979" target="_blank" rel="noopener">WhatsApp করুন</a>
+        <a class="btn btn-call" href="https://www.google.com/maps/search/?api=1&amp;query=Dhaka+Hanger+Mart+House+5+Mirpur+10+Dhaka" target="_blank" rel="noopener" data-bn="Google Maps-এ দেখুন">View on Google Maps</a>
+        <a class="btn btn-wa" href="https://wa.me/8801323579979" target="_blank" rel="noopener" data-bn="WhatsApp করুন">Chat on WhatsApp</a>
       </div>
     </div>
   </div>
@@ -487,9 +498,9 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
   <div class="wrap">
     <section class="block">
       <div class="sec-head reveal">
-        <p class="kicker">Contact</p>
-        <h2>আমাদের সেলস টিম</h2>
-        <p>Call or WhatsApp — সরাসরি কথা বলুন।</p>
+        <p class="kicker" data-bn="যোগাযোগ">Contact</p>
+        <h2 data-bn="আমাদের সেলস টিম">Our Sales Team</h2>
+        <p data-bn="Call or WhatsApp — সরাসরি কথা বলুন।">Call or WhatsApp — talk to us directly.</p>
       </div>
       <div class="team js-team"></div>
     </section>
@@ -497,9 +508,9 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
     <div class="top-block" style="padding:0;margin-top:34px">
       <a class="fb-btn" href="https://www.facebook.com/dhakahangermart" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.45 2.89h-2.33v6.99A10 10 0 0 0 22 12Z"/></svg>
-        <span>আমাদের Facebook Page<small>facebook.com/dhakahangermart — ফলো করে রাখুন</small></span>
+        <span data-bn="আমাদের Facebook Page<small>facebook.com/dhakahangermart — ফলো করে রাখুন</small>">Our Facebook Page<small>facebook.com/dhakahangermart — follow us for updates</small></span>
       </a>
-      <div class="locations js-locations" aria-label="আমাদের ঠিকানা"></div>
+      <div class="locations js-locations" aria-label="Our address"></div>
     </div>
 
     <section class="block">
@@ -507,20 +518,19 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
         <div class="panel reveal">
           <h3>
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>
-            হটলাইন
+            <span data-bn="হটলাইন">Hotline</span>
           </h3>
           <div class="hotline js-hotline"></div>
         </div>
         <div class="panel reveal">
           <h3>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            খোলার সময় ও ঠিকানা
+            <span data-bn="খোলার সময় ও ঠিকানা">Opening Hours &amp; Address</span>
           </h3>
-          <p>খোলা প্রতিদিন: <strong>সকাল ১০টা – রাত ১০টা</strong></p>
+          <p data-bn="খোলা প্রতিদিন: <strong>সকাল ১০টা – রাত ১০টা</strong>">Open daily: <strong>10 AM – 10 PM</strong></p>
           <p class="open-now"><span class="dot js-open-dot"></span><span class="js-open-text"></span></p>
-          <p style="margin-top:12px"><strong>Experience Centre:</strong> Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka</p>
-          <p style="margin-top:8px"><strong>Office / Showroom:</strong> Mirpur-10, Benaroshi Palli, Block-A, House 38/8, Line-21 (in front of Aslam Hotel)</p>
-          <a class="btn btn-call" style="margin-top:18px;width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=Dhaka+Hanger+Mart+Mirpur+10+Dhaka" target="_blank" rel="noopener">Google Maps-এ দেখুন</a>
+          <p style="margin-top:12px"><strong>Experience Centre:</strong> House 5, Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka</p>
+          <a class="btn btn-call" style="margin-top:18px;width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=Dhaka+Hanger+Mart+House+5+Mirpur+10+Dhaka" target="_blank" rel="noopener" data-bn="Google Maps-এ দেখুন">View on Google Maps</a>
         </div>
       </div>
     </section>
@@ -528,7 +538,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
     <section class="block">
       <div class="sec-head reveal">
         <p class="kicker">FAQ</p>
-        <h2>সাধারণ জিজ্ঞাসা</h2>
+        <h2 data-bn="সাধারণ জিজ্ঞাসা">Frequently asked questions</h2>
       </div>
       <div class="faq js-faq"></div>
     </section>
@@ -542,18 +552,17 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
     <img src="logo.png" alt="Dhaka Hanger Mart (DHM) logo">
     <p class="tag">Dhaka Hanger Mart · Display Better, Sell Better</p>
     <div class="foot-links">
-      <a href="#home">Home</a>
-      <a href="#products">Products</a>
-      <a href="#services">Services</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a href="#home" data-bn="হোম">Home</a>
+      <a href="#products" data-bn="প্রোডাক্ট">Products</a>
+      <a href="#services" data-bn="সার্ভিস">Services</a>
+      <a href="#projects" data-bn="প্রজেক্ট">Projects</a>
+      <a href="#about" data-bn="আমাদের সম্পর্কে">About</a>
+      <a href="#contact" data-bn="যোগাযোগ">Contact</a>
       <a href="https://www.facebook.com/dhakahangermart" target="_blank" rel="noopener">Facebook</a>
     </div>
-    <p class="addr">
-      Experience Centre: Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka<br>
-      Office / Showroom: Mirpur-10, Benaroshi Palli, Block-A, House 38/8, Line-21 (in front of Aslam Hotel)<br>
-      হটলাইন: <a href="tel:+8801842133910" style="color:inherit;font-weight:700;text-decoration:none">01842-133910</a> · <a href="tel:+8801972730720" style="color:inherit;font-weight:700;text-decoration:none">01972-730720</a> · প্রতিদিন সকাল ১০টা – রাত ১০টা
+    <p class="addr" data-bn="Experience Centre: House 5, Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka<br>হটলাইন: 01842-133910 · 01972-730720 · প্রতিদিন সকাল ১০টা – রাত ১০টা">
+      Experience Centre: House 5, Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka<br>
+      Hotline: <a href="tel:+8801842133910" style="color:inherit;font-weight:700;text-decoration:none">01842-133910</a> · <a href="tel:+8801972730720" style="color:inherit;font-weight:700;text-decoration:none">01972-730720</a> · Open daily 10 AM – 10 PM
     </p>
     <p class="powered">© <span id="year"></span> Dhaka Hanger Mart · Powered by <a href="https://zotechsolutionsbd.com" target="_blank" rel="noopener">Zotech Solutions BD</a></p>
   </div>
@@ -562,7 +571,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
 <div class="sticky-bar" aria-label="Quick contact">
   <a class="btn btn-call" href="tel:+8801323579979">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>
-    কল করুন
+    <span data-bn="কল করুন">Call Now</span>
   </a>
   <a class="btn btn-wa" href="https://wa.me/8801323579979" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.25 8.24Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.45 1.03 2.62.12.16 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>
@@ -573,92 +582,137 @@ footer{margin-top:56px;border-top:1px solid var(--line);background:var(--soft)}
 <script>
 /* ============================================================
    CMS CONTENT — website-এর সব editable data এখানে।
-   Owner admin panel (Core CMS) থেকে এই data-ই change হবে:
-   categories, services, projects, salesman, hotline, location,
-   FAQ — page-এর বাকি design এই data দিয়েই render হয়।
+   Owner admin panel (Core CMS) থেকে এই data-ই change হবে।
+   Primary language: English. BN mode = Bangla + English mix.
+   প্রতিটি item-এ English (default) ও Bangla (…Bn) দুটোই আছে।
+   একটাই ঠিকানা: Experience Centre, House 5, Mirpur 10,
+   Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi
+   Indoor Stadium, Road 7, Dhaka.
    ============================================================ */
 var CMS = {
   whatsapp: "8801323579979",
-  hours: { open: 10, close: 22, label: "সকাল ১০টা – রাত ১০টা" },
+  hours: { open: 10, close: 22, label: "10 AM – 10 PM", labelBn: "সকাল ১০টা – রাত ১০টা" },
   locations: [
     {
       label: "Experience Centre",
-      address: "Mirpur 10, Metro Rail Pillar No. 231",
+      address: "House 5, Mirpur 10, Metro Rail Pillar No. 231",
       detail: "Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka",
-      map: "https://www.google.com/maps/search/?api=1&query=Dhaka+Hanger+Mart+Mirpur+10+Dhaka"
-    },
-    {
-      label: "Office / Showroom",
-      address: "Mirpur-10, Benaroshi Palli, Block-A, House 38/8, Line-21",
-      detail: "In front of Aslam Hotel",
-      map: "https://www.google.com/maps/search/?api=1&query=Dhaka+Hanger+Mart+Benaroshi+Palli+Mirpur+10+Dhaka"
+      map: "https://www.google.com/maps/search/?api=1&query=Dhaka+Hanger+Mart+House+5+Mirpur+10+Dhaka"
     }
   ],
   categories: [
-    { icon: "hanger", name: "Hanger", bn: "হ্যাঙ্গার", desc: "পোশাকের দোকানের জন্য নানা ধরনের hanger — পণ্য গুছিয়ে, সুন্দরভাবে ঝুলিয়ে রাখার জন্য।" },
-    { icon: "mannequin", name: "Mannequin", bn: "ম্যানিকুইন", desc: "পোশাক পরে দেখানোর mannequin — ক্রেতা এক নজরেই বুঝতে পারবেন পোশাকটা কেমন লাগবে।" },
-    { icon: "rack", name: "Display Rack / Stand", bn: "ডিসপ্লে র‍্যাক ও স্ট্যান্ড", desc: "দোকানের জায়গা অনুযায়ী display rack ও stand — পণ্য সাজানো থাকবে চোখের সামনে।" },
-    { icon: "hook", name: "Wall Fitting / Hooks", bn: "ওয়াল ফিটিং ও হুক", desc: "দেয়ালের জায়গা কাজে লাগানোর wall fitting ও hooks — ছোট দোকানেও বেশি পণ্য সাজানো যাবে।" },
-    { icon: "bulb", name: "Shop Lighting", bn: "শপ লাইটিং", desc: "পণ্যের রঙ ও সৌন্দর্য ফুটিয়ে তোলার lighting solution — দোকান হবে উজ্জ্বল ও আকর্ষণীয়।" },
-    { icon: "sign", name: "Signage", bn: "সাইনেজ", desc: "দোকানের নাম ও পরিচিতি স্পষ্টভাবে তুলে ধরার signage — দূর থেকেই চোখে পড়বে।" },
-    { icon: "interior", name: "Interior Project", bn: "ইন্টেরিয়র প্রজেক্ট", desc: "পুরো দোকানের interior setup — পরিকল্পনা থেকে সাজানো পর্যন্ত একসঙ্গে।" }
+    { icon: "hanger", name: "Hanger", bn: "হ্যাঙ্গার",
+      desc: "Hangers of every kind for clothing shops — keep your garments neat and beautifully hung.",
+      descBn: "পোশাকের দোকানের জন্য নানা ধরনের hanger — পণ্য গুছিয়ে, সুন্দরভাবে ঝুলিয়ে রাখার জন্য।" },
+    { icon: "mannequin", name: "Mannequin", bn: "ম্যানিকুইন",
+      desc: "Mannequins that show your clothes worn — customers see at a glance how an outfit will look.",
+      descBn: "পোশাক পরে দেখানোর mannequin — ক্রেতা এক নজরেই বুঝতে পারবেন পোশাকটা কেমন লাগবে।" },
+    { icon: "rack", name: "Display Rack / Stand", bn: "ডিসপ্লে র‍্যাক ও স্ট্যান্ড",
+      desc: "Display racks and stands sized for your shop — your products stay arranged right in front of customers.",
+      descBn: "দোকানের জায়গা অনুযায়ী display rack ও stand — পণ্য সাজানো থাকবে চোখের সামনে।" },
+    { icon: "hook", name: "Wall Fitting / Hooks", bn: "ওয়াল ফিটিং ও হুক",
+      desc: "Wall fittings and hooks that put your wall space to work — display more, even in a small shop.",
+      descBn: "দেয়ালের জায়গা কাজে লাগানোর wall fitting ও hooks — ছোট দোকানেও বেশি পণ্য সাজানো যাবে।" },
+    { icon: "bulb", name: "Shop Lighting", bn: "শপ লাইটিং",
+      desc: "Lighting solutions that bring out the colour and beauty of your products — a bright, attractive shop.",
+      descBn: "পণ্যের রঙ ও সৌন্দর্য ফুটিয়ে তোলার lighting solution — দোকান হবে উজ্জ্বল ও আকর্ষণীয়।" },
+    { icon: "sign", name: "Signage", bn: "সাইনেজ",
+      desc: "Signage that presents your shop name and identity clearly — visible from a distance.",
+      descBn: "দোকানের নাম ও পরিচিতি স্পষ্টভাবে তুলে ধরার signage — দূর থেকেই চোখে পড়বে।" },
+    { icon: "interior", name: "Interior Project", bn: "ইন্টেরিয়র প্রজেক্ট",
+      desc: "Complete shop interior setup — from planning to final arrangement, all together.",
+      descBn: "পুরো দোকানের interior setup — পরিকল্পনা থেকে সাজানো পর্যন্ত একসঙ্গে।" }
   ],
   services: [
-    {
-      icon: "rack", name: "Display Solution", bn: "ডিসপ্লে সলিউশন",
-      desc: "আপনার পণ্য ও দোকানের জায়গা অনুযায়ী সঠিক display ব্যবস্থা সাজিয়ে দিই।",
-      points: ["Hanger, mannequin, rack — সব এক জায়গায়", "জায়গা অনুযায়ী সাজানোর পরামর্শ", "Experience Centre-এ দেখে সিদ্ধান্ত"]
-    },
-    {
-      icon: "interior", name: "Shop Interior Setup", bn: "শপ ইন্টেরিয়র সেটআপ",
-      desc: "নতুন দোকান বা পুরনো দোকানের নতুন সাজ — পুরো interior-এর পরিকল্পনা ও setup।",
-      points: ["দোকানের মাপ অনুযায়ী পরিকল্পনা", "Display, fitting ও সাজ একসঙ্গে", "Quotation-ভিত্তিক পরিষ্কার হিসাব"]
-    },
-    {
-      icon: "bulb", name: "Lighting Solution", bn: "লাইটিং সলিউশন",
-      desc: "সঠিক আলোয় পণ্য দেখাবে আরও সুন্দর — দোকানের প্রতিটি কোণের জন্য lighting পরিকল্পনা।",
-      points: ["পণ্য ফুটিয়ে তোলার আলো", "Display-এর সঙ্গে মিলিয়ে setup", "উজ্জ্বল, আকর্ষণীয় দোকান"]
-    },
-    {
-      icon: "sign", name: "End-to-End Project", bn: "সম্পূর্ণ প্রজেক্ট সাপোর্ট",
-      desc: "পরিকল্পনা, product বাছাই, signage, lighting — শুরু থেকে শেষ পর্যন্ত এক টিমের সঙ্গেই।",
-      points: ["এক জায়গায় সব সমাধান", "Salesman-এর সরাসরি গাইড", "ধাপে ধাপে পরিষ্কার প্রক্রিয়া"]
-    }
+    { icon: "rack", name: "Display Solution", bn: "ডিসপ্লে সলিউশন",
+      desc: "We set up the right display arrangement for your products and your shop space.",
+      descBn: "আপনার পণ্য ও দোকানের জায়গা অনুযায়ী সঠিক display ব্যবস্থা সাজিয়ে দিই।",
+      points: ["Hangers, mannequins and racks — all in one place", "Layout advice based on your space", "See it at the Experience Centre before deciding"],
+      pointsBn: ["Hanger, mannequin, rack — সব এক জায়গায়", "জায়গা অনুযায়ী সাজানোর পরামর্শ", "Experience Centre-এ দেখে সিদ্ধান্ত"] },
+    { icon: "interior", name: "Shop Interior Setup", bn: "শপ ইন্টেরিয়র সেটআপ",
+      desc: "A new shop or a fresh look for an old one — complete interior planning and setup.",
+      descBn: "নতুন দোকান বা পুরনো দোকানের নতুন সাজ — পুরো interior-এর পরিকল্পনা ও setup।",
+      points: ["Planned around your shop measurements", "Display, fittings and arrangement together", "Clear, quotation-based costing"],
+      pointsBn: ["দোকানের মাপ অনুযায়ী পরিকল্পনা", "Display, fitting ও সাজ একসঙ্গে", "Quotation-ভিত্তিক পরিষ্কার হিসাব"] },
+    { icon: "bulb", name: "Lighting Solution", bn: "লাইটিং সলিউশন",
+      desc: "The right light makes products look their best — lighting planned for every corner of your shop.",
+      descBn: "সঠিক আলোয় পণ্য দেখাবে আরও সুন্দর — দোকানের প্রতিটি কোণের জন্য lighting পরিকল্পনা।",
+      points: ["Light that shows off your products", "Set up to match your display", "A bright, attractive shop"],
+      pointsBn: ["পণ্য ফুটিয়ে তোলার আলো", "Display-এর সঙ্গে মিলিয়ে setup", "উজ্জ্বল, আকর্ষণীয় দোকান"] },
+    { icon: "sign", name: "End-to-End Project", bn: "সম্পূর্ণ প্রজেক্ট সাপোর্ট",
+      desc: "Planning, product selection, signage and lighting — one team from start to finish.",
+      descBn: "পরিকল্পনা, product বাছাই, signage, lighting — শুরু থেকে শেষ পর্যন্ত এক টিমের সঙ্গেই।",
+      points: ["Every solution in one place", "Direct guidance from our sales team", "A clear, step-by-step process"],
+      pointsBn: ["এক জায়গায় সব সমাধান", "Salesman-এর সরাসরি গাইড", "ধাপে ধাপে পরিষ্কার প্রক্রিয়া"] }
   ],
   projects: [
-    { icon: "mannequin", name: "Fashion / Garment Showroom", bn: "ফ্যাশন ও গার্মেন্টস শোরুম", desc: "পোশাকের showroom-এর জন্য mannequin, hanger ও display rack দিয়ে সম্পূর্ণ সাজানোর পরিকল্পনা।" },
-    { icon: "rack", name: "Retail Shop Display", bn: "রিটেইল শপ ডিসপ্লে", desc: "ছোট-বড় যেকোনো retail দোকানের জায়গা সর্বোচ্চ কাজে লাগিয়ে পণ্য সাজানোর ব্যবস্থা।" },
-    { icon: "hook", name: "Wall Display Setup", bn: "ওয়াল ডিসপ্লে সেটআপ", desc: "দেয়ালে fitting ও hooks দিয়ে অতিরিক্ত display জায়গা তৈরি — মেঝের জায়গা বাঁচবে।" },
-    { icon: "bulb", name: "Lighting & Signage Upgrade", bn: "লাইটিং ও সাইনেজ আপগ্রেড", desc: "পুরনো দোকানকে নতুন রূপ দিতে lighting ও signage বদলে ফেলুন — খরচের হিসাব quotation-এ।" }
+    { icon: "mannequin", name: "Fashion / Garment Showroom", bn: "ফ্যাশন ও গার্মেন্টস শোরুম",
+      desc: "Complete arrangement planning for clothing showrooms with mannequins, hangers and display racks.",
+      descBn: "পোশাকের showroom-এর জন্য mannequin, hanger ও display rack দিয়ে সম্পূর্ণ সাজানোর পরিকল্পনা।" },
+    { icon: "rack", name: "Retail Shop Display", bn: "রিটেইল শপ ডিসপ্লে",
+      desc: "Product display that makes the most of your space, for retail shops large and small.",
+      descBn: "ছোট-বড় যেকোনো retail দোকানের জায়গা সর্বোচ্চ কাজে লাগিয়ে পণ্য সাজানোর ব্যবস্থা।" },
+    { icon: "hook", name: "Wall Display Setup", bn: "ওয়াল ডিসপ্লে সেটআপ",
+      desc: "Extra display space on your walls with fittings and hooks — saving valuable floor space.",
+      descBn: "দেয়ালে fitting ও hooks দিয়ে অতিরিক্ত display জায়গা তৈরি — মেঝের জায়গা বাঁচবে।" },
+    { icon: "bulb", name: "Lighting & Signage Upgrade", bn: "লাইটিং ও সাইনেজ আপগ্রেড",
+      desc: "Give an older shop a new look by upgrading its lighting and signage — costing shown in your quotation.",
+      descBn: "পুরনো দোকানকে নতুন রূপ দিতে lighting ও signage বদলে ফেলুন — খরচের হিসাব quotation-এ।" }
   ],
   why: [
-    { icon: "eye", title: "দেখে সিদ্ধান্ত নিন", desc: "Mirpur 10 Experience Centre-এ display setup নিজে দেখে, বুঝে তারপর সিদ্ধান্ত নিতে পারবেন।" },
-    { icon: "grid", title: "সব সমাধান এক জায়গায়", desc: "Hanger থেকে interior project — দোকান সাজানোর সবকিছু এক ঠিকানায়, আলাদা আলাদা খুঁজতে হবে না।" },
-    { icon: "chat", title: "Salesman-এর সরাসরি পরামর্শ", desc: "কল বা WhatsApp-এ সরাসরি salesman-এর সঙ্গে কথা — আপনার দোকান অনুযায়ী সঠিক পরামর্শ পাবেন।" },
-    { icon: "doc", title: "Quotation-ভিত্তিক হিসাব", desc: "আগে quotation, তারপর সিদ্ধান্ত — খরচের হিসাব থাকবে পরিষ্কার ও স্বচ্ছ।" }
+    { icon: "eye", title: "See before you decide", titleBn: "দেখে সিদ্ধান্ত নিন",
+      desc: "Visit our Mirpur 10 Experience Centre, see the display setups in person, then decide with confidence.",
+      descBn: "Mirpur 10 Experience Centre-এ display setup নিজে দেখে, বুঝে তারপর সিদ্ধান্ত নিতে পারবেন।" },
+    { icon: "grid", title: "Everything in one place", titleBn: "সব সমাধান এক জায়গায়",
+      desc: "From hangers to a full interior project — everything for your shop at one address, no running around.",
+      descBn: "Hanger থেকে interior project — দোকান সাজানোর সবকিছু এক ঠিকানায়, আলাদা আলাদা খুঁজতে হবে না।" },
+    { icon: "chat", title: "Direct advice from our sales team", titleBn: "Salesman-এর সরাসরি পরামর্শ",
+      desc: "Talk directly with our sales team by call or WhatsApp and get advice that fits your shop.",
+      descBn: "কল বা WhatsApp-এ সরাসরি salesman-এর সঙ্গে কথা — আপনার দোকান অনুযায়ী সঠিক পরামর্শ পাবেন।" },
+    { icon: "doc", title: "Quotation-based pricing", titleBn: "Quotation-ভিত্তিক হিসাব",
+      desc: "Quotation first, decision after — your costing stays clear and transparent.",
+      descBn: "আগে quotation, তারপর সিদ্ধান্ত — খরচের হিসাব থাকবে পরিষ্কার ও স্বচ্ছ।" }
   ],
   steps: [
-    { title: "কল বা WhatsApp করুন", desc: "Salesman-এর নম্বরে কল করুন অথবা WhatsApp-এ আপনার প্রয়োজন জানান।" },
-    { title: "প্রয়োজন জানান / Centre-এ আসুন", desc: "দোকানের ধরন ও জায়গার কথা জানান, অথবা Experience Centre-এ এসে দেখে যান।" },
-    { title: "Quotation নিন", desc: "আপনার প্রয়োজন অনুযায়ী দামসহ quotation তৈরি করে দেওয়া হবে।" },
-    { title: "Confirm করুন", desc: "Quotation পছন্দ হলে confirm করুন — বাকি প্রক্রিয়া salesman গাইড করবেন।" }
+    { title: "Call or WhatsApp us", titleBn: "কল বা WhatsApp করুন",
+      desc: "Call our sales team or send your requirements on WhatsApp.",
+      descBn: "Salesman-এর নম্বরে কল করুন অথবা WhatsApp-এ আপনার প্রয়োজন জানান।" },
+    { title: "Share your needs / visit the Centre", titleBn: "প্রয়োজন জানান / Centre-এ আসুন",
+      desc: "Tell us about your shop type and space, or visit the Experience Centre and see for yourself.",
+      descBn: "দোকানের ধরন ও জায়গার কথা জানান, অথবা Experience Centre-এ এসে দেখে যান।" },
+    { title: "Get your quotation", titleBn: "Quotation নিন",
+      desc: "We prepare a quotation with prices based on your requirements.",
+      descBn: "আপনার প্রয়োজন অনুযায়ী দামসহ quotation তৈরি করে দেওয়া হবে।" },
+    { title: "Confirm your order", titleBn: "Confirm করুন",
+      desc: "Happy with the quotation? Confirm it — our sales team will guide the rest of the process.",
+      descBn: "Quotation পছন্দ হলে confirm করুন — বাকি প্রক্রিয়া salesman গাইড করবেন।" }
   ],
   team: [
-    { name: "Md Shohanuzzaman (Omi)", role: "Sales Consultant", phone: "01323-579979", tel: "+8801323579979", wa: "8801323579979", initials: "MS" },
-    { name: "Zakaria (জাকারিয়া)", role: "Sales Consultant", phone: "", initials: "Z" },
-    { name: "Monir (মনির)", role: "Sales Consultant", phone: "", initials: "M" },
-    { name: "Shakil (শাকিল)", role: "Sales Consultant", phone: "", initials: "S" }
+    { name: "Md Shohanuzzaman (Omi)", nameBn: "Md Shohanuzzaman (Omi)", role: "Sales Consultant", roleBn: "সেলস কনসালট্যান্ট", phone: "01323-579979", tel: "+8801323579979", wa: "8801323579979", initials: "MS" },
+    { name: "Zakaria", nameBn: "Zakaria (জাকারিয়া)", role: "Sales Consultant", roleBn: "সেলস কনসালট্যান্ট", phone: "", initials: "Z" },
+    { name: "Monir", nameBn: "Monir (মনির)", role: "Sales Consultant", roleBn: "সেলস কনসালট্যান্ট", phone: "", initials: "M" },
+    { name: "Shakil", nameBn: "Shakil (শাকিল)", role: "Sales Consultant", roleBn: "সেলস কনসালট্যান্ট", phone: "", initials: "S" }
   ],
   hotlines: [
     { display: "01842-133910", tel: "+8801842133910" },
     { display: "01972-730720", tel: "+8801972730720" }
   ],
   faq: [
-    { q: "দাম কীভাবে জানতে পারব?", a: "প্রতিটি product ও project-এর দাম প্রয়োজন অনুযায়ী quotation-এ জানানো হয়। কল বা WhatsApp-এ আপনার প্রয়োজন জানালেই salesman দামসহ বিস্তারিত জানিয়ে দেবেন।" },
-    { q: "Experience Centre কোথায়?", a: "Mirpur 10, Metro Rail Pillar No. 231 — Shaheed Suhrawardi Indoor Stadium-এর বিপরীতে, Road 7, Dhaka। এছাড়া Office / Showroom: Mirpur-10, Benaroshi Palli, Block-A, House 38/8, Line-21 (Aslam Hotel-এর সামনে)।" },
-    { q: "কখন খোলা থাকে?", a: "প্রতিদিন সকাল ১০টা থেকে রাত ১০টা পর্যন্ত খোলা থাকে।" },
-    { q: "পুরো দোকানের interior করতে চাইলে কীভাবে শুরু করব?", a: "Salesman-কে কল বা WhatsApp করে দোকানের ধরন ও জায়গার মাপ জানান। তারপর আপনার প্রয়োজন অনুযায়ী পরিকল্পনা ও quotation তৈরি করে দেওয়া হবে।" },
-    { q: "আসার আগে product দেখতে পারব?", a: "আমাদের Facebook Page (facebook.com/dhakahangermart) ফলো করে রাখুন — নতুন product ও আপডেট সেখানেই পাবেন। নির্দিষ্ট কিছুর ছবি বা তথ্য চাইলে WhatsApp-এ জিজ্ঞেস করুন।" }
+    { q: "How can I find out the prices?", qBn: "দাম কীভাবে জানতে পারব?",
+      a: "Prices for each product and project are shared in a quotation based on your requirements. Call or WhatsApp us with what you need and our sales team will share prices and full details.",
+      aBn: "প্রতিটি product ও project-এর দাম প্রয়োজন অনুযায়ী quotation-এ জানানো হয়। কল বা WhatsApp-এ আপনার প্রয়োজন জানালেই salesman দামসহ বিস্তারিত জানিয়ে দেবেন।" },
+    { q: "Where is the Experience Centre?", qBn: "Experience Centre কোথায়?",
+      a: "House 5, Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka.",
+      aBn: "House 5, Mirpur 10, Metro Rail Pillar No. 231, Opposite Shaheed Suhrawardi Indoor Stadium, Road 7, Dhaka।" },
+    { q: "What are your opening hours?", qBn: "কখন খোলা থাকে?",
+      a: "We are open every day from 10 AM to 10 PM.",
+      aBn: "প্রতিদিন সকাল ১০টা থেকে রাত ১০টা পর্যন্ত খোলা থাকে।" },
+    { q: "I want a full shop interior — how do I start?", qBn: "পুরো দোকানের interior করতে চাইলে কীভাবে শুরু করব?",
+      a: "Call or WhatsApp our sales team with your shop type and space measurements. We will then prepare a plan and quotation for your requirements.",
+      aBn: "Salesman-কে কল বা WhatsApp করে দোকানের ধরন ও জায়গার মাপ জানান। তারপর আপনার প্রয়োজন অনুযায়ী পরিকল্পনা ও quotation তৈরি করে দেওয়া হবে।" },
+    { q: "Can I see products before visiting?", qBn: "আসার আগে product দেখতে পারব?",
+      a: "Follow our Facebook Page (facebook.com/dhakahangermart) for new products and updates. For photos or details of anything specific, just ask us on WhatsApp.",
+      aBn: "আমাদের Facebook Page (facebook.com/dhakahangermart) ফলো করে রাখুন — নতুন product ও আপডেট সেখানেই পাবেন। নির্দিষ্ট কিছুর ছবি বা তথ্য চাইলে WhatsApp-এ জিজ্ঞেস করুন।" }
   ]
 };
 
@@ -692,85 +746,163 @@ function fillAll(selector, html) {
   for (var i = 0; i < nodes.length; i++) nodes[i].innerHTML = html;
 }
 
-/* ---------- Render CMS data ---------- */
-fillAll(".js-locations", CMS.locations.map(function (loc) {
-  return '<a class="loc reveal" href="' + loc.map + '" target="_blank" rel="noopener">' +
-    '<span class="pin">' + icon("pin") + '</span>' +
-    '<span><span class="label">' + loc.label + '</span>' +
-    '<span class="addr">' + loc.address + '<span>' + loc.detail + '</span></span></span>' +
-    '<span class="go">Map ›</span></a>';
-}).join(""));
+/* ---------- Language: EN (primary/default) | BN (Bangla + English) ---------- */
+var LANG = "en";
+try {
+  var savedLang = window.localStorage.getItem("dhm-lang");
+  if (savedLang === "bn" || savedLang === "en") LANG = savedLang;
+} catch (e) { /* storage unavailable — default English */ }
 
-fillAll(".js-categories", CMS.categories.map(function (c) {
-  return '<article class="card reveal"><div class="icon">' + icon(c.icon) + '</div>' +
-    '<h3>' + c.name + '<small>' + c.bn + '</small></h3><p>' + c.desc + '</p>' +
-    '<a class="card-cta" href="' + waLink("আসসালামু আলাইকুম, Dhaka Hanger Mart-এর " + c.name + " সম্পর্কে জানতে চাই।") + '" target="_blank" rel="noopener">' + WA_SVG + 'দাম জানতে WhatsApp করুন</a></article>';
-}).join(""));
+/* Capture the English (default) markup of every translatable static element */
+var i18nNodes = document.querySelectorAll("[data-bn]");
+for (var n = 0; n < i18nNodes.length; n++) {
+  i18nNodes[n].setAttribute("data-en", i18nNodes[n].innerHTML);
+}
 
-fillAll(".js-services", CMS.services.map(function (s) {
-  return '<article class="card reveal"><div class="icon">' + icon(s.icon) + '</div>' +
-    '<h3>' + s.name + '<small>' + s.bn + '</small></h3><p>' + s.desc + '</p>' +
-    '<ul>' + s.points.map(function (p) { return '<li>' + icon("check") + '<span>' + p + '</span></li>'; }).join("") + '</ul>' +
-    '<a class="card-cta" href="' + waLink("আসসালামু আলাইকুম, Dhaka Hanger Mart-এর " + s.name + " service সম্পর্কে জানতে চাই।") + '" target="_blank" rel="noopener">' + WA_SVG + 'WhatsApp-এ জিজ্ঞেস করুন</a></article>';
-}).join(""));
+function t(en, bn) { return LANG === "bn" ? bn : en; }
 
-fillAll(".js-projects", CMS.projects.map(function (p) {
-  return '<article class="card reveal"><div class="icon">' + icon(p.icon) + '</div>' +
-    '<h3>' + p.name + '<small>' + p.bn + '</small></h3><p>' + p.desc + '</p>' +
-    '<a class="card-cta" href="' + waLink("আসসালামু আলাইকুম, আমার দোকানের জন্য " + p.name + " project নিয়ে আলোচনা করতে চাই।") + '" target="_blank" rel="noopener">' + WA_SVG + 'Quotation-এর জন্য WhatsApp করুন</a></article>';
-}).join(""));
-
-fillAll(".js-why", CMS.why.map(function (w) {
-  return '<div class="why-item reveal"><div class="icon">' + icon(w.icon) + '</div>' +
-    '<div><h3>' + w.title + '</h3><p>' + w.desc + '</p></div></div>';
-}).join(""));
-
-var BN_NUM = ["১", "২", "৩", "৪", "৫", "৬"];
-fillAll(".js-steps", CMS.steps.map(function (s, i) {
-  return '<div class="step reveal"><div class="num">' + (BN_NUM[i] || (i + 1)) + '</div>' +
-    '<h3>' + s.title + '</h3><p>' + s.desc + '</p></div>';
-}).join(""));
-
-fillAll(".js-team", CMS.team.map(function (m) {
-  if (m.phone) {
-    return '<article class="person reveal"><div class="avatar" aria-hidden="true">' + m.initials + '</div>' +
-      '<h3>' + m.name + '</h3><p class="role">' + m.role + '</p><p class="number">' + m.phone + '</p>' +
-      '<div class="actions">' +
-      '<a class="btn btn-call" href="tel:' + m.tel + '">' + CALL_SVG + 'কল করুন</a>' +
-      '<a class="btn btn-wa" href="https://wa.me/' + m.wa + '" target="_blank" rel="noopener">' + WA_SVG + 'WhatsApp</a>' +
-      '</div></article>';
+function renderContent() {
+  /* Static text */
+  var nodes = document.querySelectorAll("[data-bn]");
+  for (var i = 0; i < nodes.length; i++) {
+    nodes[i].innerHTML = LANG === "bn" ? nodes[i].getAttribute("data-bn") : nodes[i].getAttribute("data-en");
   }
-  return '<article class="person placeholder reveal"><div class="avatar" aria-hidden="true">' + m.initials + '</div>' +
-    '<h3>' + m.name + '</h3><p class="role">' + m.role + '</p>' +
-    '<p class="note">নম্বর শীঘ্রই যোগ করা হবে<br>আপাতত <a href="tel:' + CMS.hotlines[0].tel + '">হটলাইনে কল করুন</a></p></article>';
-}).join(""));
+  document.documentElement.lang = LANG === "bn" ? "bn" : "en";
 
-fillAll(".js-hotline", CMS.hotlines.map(function (h) {
-  return '<a href="tel:' + h.tel + '">' + h.display + ' <span>কল করুন</span></a>';
-}).join(""));
+  /* Language switch state */
+  var enBtn = document.getElementById("langEn");
+  var bnBtn = document.getElementById("langBn");
+  enBtn.classList.toggle("active", LANG === "en");
+  bnBtn.classList.toggle("active", LANG === "bn");
+  enBtn.setAttribute("aria-pressed", LANG === "en" ? "true" : "false");
+  bnBtn.setAttribute("aria-pressed", LANG === "bn" ? "true" : "false");
 
-fillAll(".js-faq", CMS.faq.map(function (f) {
-  return '<details class="reveal"><summary>' + f.q + '</summary><p>' + f.a + '</p></details>';
-}).join(""));
+  /* Single address card */
+  fillAll(".js-locations", CMS.locations.map(function (loc) {
+    return '<a class="loc reveal" href="' + loc.map + '" target="_blank" rel="noopener">' +
+      '<span class="pin">' + icon("pin") + '</span>' +
+      '<span><span class="label">' + loc.label + '</span>' +
+      '<span class="addr">' + loc.address + '<span>' + loc.detail + '</span></span></span>' +
+      '<span class="go">' + t("Map ›", "ম্যাপ ›") + '</span></a>';
+  }).join(""));
 
-document.getElementById("heroChips").innerHTML = CMS.categories.map(function (c) {
-  return '<a href="#products">' + c.name + '</a>';
-}).join("");
+  fillAll(".js-categories", CMS.categories.map(function (c) {
+    var sub = LANG === "bn" ? '<small>' + c.bn + '</small>' : '';
+    return '<article class="card reveal"><div class="icon">' + icon(c.icon) + '</div>' +
+      '<h3>' + c.name + sub + '</h3><p>' + t(c.desc, c.descBn) + '</p>' +
+      '<a class="card-cta" href="' + waLink(t(
+        "Hello, I would like to know about " + c.name + " at Dhaka Hanger Mart.",
+        "আসসালামু আলাইকুম, Dhaka Hanger Mart-এর " + c.name + " সম্পর্কে জানতে চাই।")) +
+      '" target="_blank" rel="noopener">' + WA_SVG + t("Ask price on WhatsApp", "দাম জানতে WhatsApp করুন") + '</a></article>';
+  }).join(""));
+
+  fillAll(".js-services", CMS.services.map(function (s) {
+    var sub = LANG === "bn" ? '<small>' + s.bn + '</small>' : '';
+    var points = LANG === "bn" ? s.pointsBn : s.points;
+    return '<article class="card reveal"><div class="icon">' + icon(s.icon) + '</div>' +
+      '<h3>' + s.name + sub + '</h3><p>' + t(s.desc, s.descBn) + '</p>' +
+      '<ul>' + points.map(function (p) { return '<li>' + icon("check") + '<span>' + p + '</span></li>'; }).join("") + '</ul>' +
+      '<a class="card-cta" href="' + waLink(t(
+        "Hello, I would like to know about the " + s.name + " service at Dhaka Hanger Mart.",
+        "আসসালামু আলাইকুম, Dhaka Hanger Mart-এর " + s.name + " service সম্পর্কে জানতে চাই।")) +
+      '" target="_blank" rel="noopener">' + WA_SVG + t("Ask on WhatsApp", "WhatsApp-এ জিজ্ঞেস করুন") + '</a></article>';
+  }).join(""));
+
+  fillAll(".js-projects", CMS.projects.map(function (p) {
+    var sub = LANG === "bn" ? '<small>' + p.bn + '</small>' : '';
+    return '<article class="card reveal"><div class="icon">' + icon(p.icon) + '</div>' +
+      '<h3>' + p.name + sub + '</h3><p>' + t(p.desc, p.descBn) + '</p>' +
+      '<a class="card-cta" href="' + waLink(t(
+        "Hello, I would like to discuss a " + p.name + " project for my shop.",
+        "আসসালামু আলাইকুম, আমার দোকানের জন্য " + p.name + " project নিয়ে আলোচনা করতে চাই।")) +
+      '" target="_blank" rel="noopener">' + WA_SVG + t("WhatsApp for a quotation", "Quotation-এর জন্য WhatsApp করুন") + '</a></article>';
+  }).join(""));
+
+  fillAll(".js-why", CMS.why.map(function (w) {
+    return '<div class="why-item reveal"><div class="icon">' + icon(w.icon) + '</div>' +
+      '<div><h3>' + t(w.title, w.titleBn) + '</h3><p>' + t(w.desc, w.descBn) + '</p></div></div>';
+  }).join(""));
+
+  var BN_NUM = ["১", "২", "৩", "৪", "৫", "৬"];
+  fillAll(".js-steps", CMS.steps.map(function (s, idx) {
+    var num = LANG === "bn" ? (BN_NUM[idx] || (idx + 1)) : (idx + 1);
+    return '<div class="step reveal"><div class="num">' + num + '</div>' +
+      '<h3>' + t(s.title, s.titleBn) + '</h3><p>' + t(s.desc, s.descBn) + '</p></div>';
+  }).join(""));
+
+  fillAll(".js-team", CMS.team.map(function (m) {
+    var name = t(m.name, m.nameBn);
+    var role = t(m.role, m.roleBn);
+    if (m.phone) {
+      return '<article class="person reveal"><div class="avatar" aria-hidden="true">' + m.initials + '</div>' +
+        '<h3>' + name + '</h3><p class="role">' + role + '</p><p class="number">' + m.phone + '</p>' +
+        '<div class="actions">' +
+        '<a class="btn btn-call" href="tel:' + m.tel + '">' + CALL_SVG + t("Call Now", "কল করুন") + '</a>' +
+        '<a class="btn btn-wa" href="https://wa.me/' + m.wa + '" target="_blank" rel="noopener">' + WA_SVG + 'WhatsApp</a>' +
+        '</div></article>';
+    }
+    return '<article class="person placeholder reveal"><div class="avatar" aria-hidden="true">' + m.initials + '</div>' +
+      '<h3>' + name + '</h3><p class="role">' + role + '</p>' +
+      '<p class="note">' + t("Number coming soon", "নম্বর শীঘ্রই যোগ করা হবে") + '<br>' +
+      t("For now, ", "আপাতত ") + '<a href="tel:' + CMS.hotlines[0].tel + '">' +
+      t("call our hotline", "হটলাইনে কল করুন") + '</a></p></article>';
+  }).join(""));
+
+  fillAll(".js-hotline", CMS.hotlines.map(function (h) {
+    return '<a href="tel:' + h.tel + '">' + h.display + ' <span>' + t("Call Now", "কল করুন") + '</span></a>';
+  }).join(""));
+
+  fillAll(".js-faq", CMS.faq.map(function (f) {
+    return '<details class="reveal"><summary>' + t(f.q, f.qBn) + '</summary><p>' + t(f.a, f.aBn) + '</p></details>';
+  }).join(""));
+
+  document.getElementById("heroChips").innerHTML = CMS.categories.map(function (c) {
+    return '<a href="#products">' + c.name + '</a>';
+  }).join("");
+
+  /* Prefilled WhatsApp messages follow the selected language */
+  var general = document.querySelectorAll(".js-wa-general");
+  for (var g = 0; g < general.length; g++) {
+    general[g].href = waLink(t(
+      "Hello, I would like to know more about Dhaka Hanger Mart.",
+      "আসসালামু আলাইকুম, Dhaka Hanger Mart সম্পর্কে জানতে চাই।"));
+  }
+  var project = document.querySelectorAll(".js-wa-project");
+  for (var p = 0; p < project.length; p++) {
+    project[p].href = waLink(t(
+      "Hello, I would like to discuss an interior project for my shop.",
+      "আসসালামু আলাইকুম, আমার দোকানের interior project নিয়ে আলোচনা করতে চাই।"));
+  }
+
+  renderOpenStatus();
+  watchReveals();
+}
 
 /* ---------- Open-now indicator (Dhaka time, UTC+6) ---------- */
-(function () {
+function renderOpenStatus() {
   var now = new Date();
   var dhaka = new Date(now.getTime() + (now.getTimezoneOffset() + 360) * 60000);
   var mins = dhaka.getHours() * 60 + dhaka.getMinutes();
   var open = mins >= CMS.hours.open * 60 && mins < CMS.hours.close * 60;
-  var text = open ? "এখন খোলা আছে — রাত ১০টা পর্যন্ত" : "এখন বন্ধ — সকাল ১০টায় খুলবে";
+  var text = open
+    ? t("Open now — until 10 PM", "এখন খোলা আছে — রাত ১০টা পর্যন্ত")
+    : t("Closed now — opens at 10 AM", "এখন বন্ধ — সকাল ১০টায় খুলবে");
   var dots = document.querySelectorAll(".js-open-dot");
   var texts = document.querySelectorAll(".js-open-text");
   for (var i = 0; i < dots.length; i++) dots[i].classList.toggle("closed", !open);
   for (var j = 0; j < texts.length; j++) texts[j].textContent = text;
   document.getElementById("heroDot").classList.toggle("closed", !open);
-  document.getElementById("heroOpen").textContent = text + " · প্রতিদিন " + CMS.hours.label;
-})();
+  document.getElementById("heroOpen").textContent = text + " · " +
+    t("Open daily " + CMS.hours.label, "প্রতিদিন " + CMS.hours.labelBn);
+}
+
+function setLang(lang) {
+  LANG = lang === "bn" ? "bn" : "en";
+  try { window.localStorage.setItem("dhm-lang", LANG); } catch (e) { /* ignore */ }
+  renderContent();
+}
+document.getElementById("langEn").addEventListener("click", function () { setLang("en"); });
+document.getElementById("langBn").addEventListener("click", function () { setLang("bn"); });
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -819,6 +951,7 @@ function showPage() {
   watchReveals();
 }
 window.addEventListener("hashchange", showPage);
+renderContent();
 showPage();
 </script>
 <script>window.CMS_CFG={slug:'dhaka-hanger-mart',type:'shop',mode:'info',server:{apiBase:'https://api.zotechsolutionsbd.com/api',apiKey:'PASTE_SHOP_API_KEY_HERE',shopCode:'WEB-B5A290'}};</script><script src="https://cms.zotechsolutionsbd.com/cms-sync.js?v=20270101c"></script></body>
